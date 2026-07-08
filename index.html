@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhi Pal — AI-Driven SEO & Digital Growth Strategist</title>
+<meta name="description" content="Abhi Pal — SEO, AEO & GEO strategist. 6+ years driving organic growth, AI search visibility, and technical SEO for SaaS and B2B brands.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1B2430;
+    --ink-soft:#4B5563;
+    --paper:#EDF0F2;
+    --card:#FFFFFF;
+    --gold:#B9832E;
+    --gold-bg:#FBF0DC;
+    --teal:#0F6B67;
+    --teal-bg:#E4F0EE;
+    --coral:#C85A38;
+    --line:#DADFE3;
+    --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  .slab{font-family:'Roboto Slab',serif;}
+  a{color:inherit;text-decoration:none;}
+
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px;}
+
+  /* ===== NAV ===== */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(237,240,242,0.88);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;}
+  .nav-name{font-family:'Roboto Slab',serif;font-weight:700;font-size:16px;letter-spacing:0.2px;}
+  .nav-links{display:flex;gap:22px;font-size:13px;color:var(--ink-soft);}
+  .nav-links a:hover{color:var(--teal);}
+  @media(max-width:600px){.nav-links{display:none;}}
+
+  /* ===== HERO ===== */
+  .hero{padding:56px 0 40px;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;
+    color:var(--teal);background:var(--teal-bg);
+    padding:5px 12px;border-radius:100px;
+    margin-bottom:18px;
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--teal);display:inline-block;}
+
+  .search-bar{
+    display:flex;align-items:center;gap:10px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:100px;
+    padding:13px 20px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:14px;
+    color:var(--ink-soft);
+    box-shadow:0 1px 2px rgba(20,30,40,0.04);
+    margin-bottom:22px;
+  }
+  .search-bar svg{flex-shrink:0;opacity:0.5;}
+  .type-cursor{display:inline-block;width:2px;height:15px;background:var(--teal);margin-left:2px;animation:blink 1s step-end infinite;vertical-align:middle;}
+  @keyframes blink{50%{opacity:0;}}
+
+  .ai-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:28px 30px;
+    box-shadow:0 4px 18px rgba(20,30,40,0.06);
+    opacity:0;
+    animation:riseIn 0.7s ease-out 0.35s forwards;
+  }
+  @keyframes riseIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+  .ai-card-label{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1.2px;
+    text-transform:uppercase;color:var(--ink-soft);margin-bottom:12px;
+    display:flex;align-items:center;gap:6px;
+  }
+  .ai-card p{font-size:16.5px;color:var(--ink);}
+  .cite{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;font-weight:600;
+    background:var(--gold-bg);color:var(--gold);
+    padding:1px 6px;border-radius:5px;
+    margin:0 1px;
+    display:inline-block;
+    cursor:pointer;
+    transition:transform 0.15s ease, background 0.15s ease;
+  }
+  .cite:hover{background:var(--gold);color:#fff;transform:translateY(-1px);}
+
+  .identity{margin-top:36px;}
+  .identity h1{font-family:'Roboto Slab',serif;font-weight:700;font-size:clamp(32px,5vw,44px);letter-spacing:-0.5px;}
+  .identity .role{font-size:17px;color:var(--ink-soft);margin-top:6px;}
+  .contact-row{
+    display:flex;flex-wrap:wrap;gap:16px;
+    margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink-soft);
+  }
+  .contact-row a{border-bottom:1px solid transparent;transition:border-color 0.15s ease, color 0.15s ease;}
+  .contact-row a:hover{color:var(--teal);border-color:var(--teal);}
+
+  /* ===== STAT STRIP ===== */
+  .stat-strip{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    margin:44px 0 0;
+  }
+  .stat{padding:22px 16px;text-align:center;border-right:1px solid var(--line);}
+  .stat:last-child{border-right:none;}
+  .stat .num{font-family:'Roboto Slab',serif;font-weight:700;font-size:clamp(20px,3vw,28px);color:var(--coral);}
+  .stat .lbl{font-size:11.5px;color:var(--ink-soft);margin-top:4px;text-transform:uppercase;letter-spacing:0.5px;}
+  @media(max-width:600px){
+    .stat-strip{grid-template-columns:repeat(2,1fr);}
+    .stat:nth-child(2){border-right:none;}
+  }
+
+  /* ===== SECTIONS ===== */
+  section{padding:64px 0;}
+  .section-head{margin-bottom:32px;}
+  .section-eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px;
+  }
+  .section-title{font-family:'Roboto Slab',serif;font-weight:700;font-size:28px;}
+  .section-sub{color:var(--ink-soft);font-size:14.5px;margin-top:8px;max-width:560px;}
+
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity 0.6s ease, transform 0.6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ===== SOURCE CARDS ===== */
+  .source{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 28px;margin-bottom:18px;
+    scroll-margin-top:80px;
+    transition:box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .source:target, .source.flash{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-bg);}
+  .source-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+  .source-num{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;
+    color:var(--gold);background:var(--gold-bg);
+    padding:2px 8px;border-radius:5px;margin-right:8px;
+  }
+  .source-title{font-family:'Roboto Slab',serif;font-weight:600;font-size:18.5px;}
+  .source-meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);margin-top:4px;}
+  .source-dates{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);white-space:nowrap;}
+  .source-desc{margin:14px 0 12px;color:var(--ink-soft);font-size:14.5px;}
+  .metrics{display:flex;flex-wrap:wrap;gap:8px;}
+  .metric-chip{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;
+    background:var(--teal-bg);color:var(--teal);
+    padding:5px 10px;border-radius:7px;
+  }
+
+  /* ===== TOOLS BUILT ===== */
+  .tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  @media(max-width:720px){.tool-grid{grid-template-columns:1fr;}}
+  .tool-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;transition:transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .tool-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(20,30,40,0.08);}
+  .tool-icon{
+    width:34px;height:34px;border-radius:8px;background:var(--teal-bg);color:var(--teal);
+    display:flex;align-items:center;justify-content:center;margin-bottom:14px;
+  }
+  .tool-card h3{font-family:'Roboto Slab',serif;font-size:15.5px;font-weight:600;margin-bottom:8px;}
+  .tool-card p{font-size:13.5px;color:var(--ink-soft);}
+  .tool-stack{margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--gold);}
+
+  /* ===== SCHEMA BLOCK ===== */
+  .schema-block{
+    background:var(--ink);color:#D7E2E0;
+    border-radius:var(--radius);padding:26px 28px;
+    font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:1.8;
+    overflow-x:auto;
+  }
+  .schema-block .k{color:#7FB8B4;}
+  .schema-block .s{color:#E0B36A;}
+  .schema-block .c{color:#8C97A3;}
+
+  /* ===== TIMELINE ===== */
+  .log{border-left:2px solid var(--line);margin-left:6px;}
+  .log-item{position:relative;padding:0 0 26px 26px;}
+  .log-item::before{
+    content:'';position:absolute;left:-6.5px;top:4px;
+    width:11px;height:11px;border-radius:50%;
+    background:var(--card);border:2px solid var(--teal);
+  }
+  .log-item:last-child{padding-bottom:0;}
+  .log-date{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--teal);}
+  .log-role{font-family:'Roboto Slab',serif;font-weight:600;font-size:15.5px;margin-top:2px;}
+  .log-co{font-size:13px;color:var(--ink-soft);}
+
+  /* ===== FOOTER ===== */
+  footer{
+    border-top:1px solid var(--line);
+    padding:48px 0 60px;text-align:center;
+  }
+  footer h2{font-family:'Roboto Slab',serif;font-size:26px;margin-bottom:10px;}
+  footer p{color:var(--ink-soft);font-size:14.5px;margin-bottom:22px;}
+  .cta-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:#fff;
+    padding:13px 26px;border-radius:100px;
+    font-size:14.5px;font-weight:500;
+    transition:background 0.2s ease;
+  }
+  .cta-btn:hover{background:var(--teal);}
+  .footer-links{margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--ink-soft);}
+  .footer-links a{margin:0 8px;}
+  .footer-links a:hover{color:var(--teal);}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;}
+    .reveal{opacity:1;transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="nav-name">Abhi Pal</div>
+    <div class="nav-links">
+      <a href="#sources">Case Studies</a>
+      <a href="#built">Projects Built</a>
+      <a href="#log">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot"></span>AI Search Result — Answer Engine Preview</div>
+
+    <div class="search-bar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <span id="typed-query"></span><span class="type-cursor"></span>
+    </div>
+
+    <div class="ai-card">
+      <div class="ai-card-label">✦ AI Overview</div>
+      <p>
+        <strong>Abhi Pal</strong> is an SEO, AEO & GEO strategist with 6+ years of experience helping SaaS and B2B brands grow organic visibility<span class="cite" onclick="jump('s1')">1</span>. He led a full-funnel SEO overhaul for a US-based event-registration platform, driving 300% organic traffic growth and 400%+ blog impressions in six months<span class="cite" onclick="jump('s1')">1</span>. Earlier work includes a 210% session increase for a US ed-tech brand<span class="cite" onclick="jump('s2')">2</span> and raising a client's Domain Authority from 22 to 38 through link-building and team leadership<span class="cite" onclick="jump('s3')">3</span>. He also builds his own AI-powered SEO tooling, including a custom AEO/GEO audit tool using the Anthropic API<span class="cite" onclick="jump('built')">4</span>.
+      </p>
+    </div>
+
+    <div class="identity">
+      <h1>Abhi Pal</h1>
+      <div class="role">AI-Driven SEO & Digital Growth Strategist — Organic Traffic, AEO/GEO & Technical SEO</div>
+      <div class="contact-row">
+        <a href="mailto:Abhinavpal02@gmail.com">Abhinavpal02@gmail.com</a>
+        <a href="tel:+919650115654">+91-9650115654</a>
+        <a href="http://linkedin.com/in/abhipal-digitalmarketer" target="_blank" rel="noopener">LinkedIn</a>
+        <span>New Delhi, India</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="stat-strip wrap">
+    <div class="stat"><div class="num">300%</div><div class="lbl">Organic Growth</div></div>
+    <div class="stat"><div class="num">400%+</div><div class="lbl">Blog Impressions</div></div>
+    <div class="stat"><div class="num">22→38</div><div class="lbl">Domain Authority</div></div>
+    <div class="stat"><div class="num">6+ yrs</div><div class="lbl">Experience</div></div>
+  </div>
+</header>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">Sources [1–4]</div>
+      <div class="section-title">Case Studies</div>
+      <div class="section-sub">The work behind the numbers above — each one cited in the overview.</div>
+    </div>
+
+    <div class="source reveal" id="s1">
+      <div class="source-top">
+        <div>
+          <span class="source-num">1</span><span class="source-title">runtheday.com — Full-Funnel SEO & AEO/GEO Strategy</span>
+          <div class="source-meta">Senior Digital Marketing Executive · Quokka Labs · US race registration & timing SaaS</div>
+        </div>
+        <div class="source-dates">Aug 2023 – Present</div>
+      </div>
+      <p class="source-desc">Owned SEO and growth strategy end-to-end: built a content framework around high-intent race-organizer search queries, implemented AEO/GEO strategies for AI search visibility, overhauled site structure, internal linking and schema, and strengthened E-E-A-T signals across key landing pages.</p>
+      <div class="metrics">
+        <span class="metric-chip">+300% organic traffic</span>
+        <span class="metric-chip">+400% blog impressions (6 mo)</span>
+        <span class="metric-chip">+40% Core Web Vitals</span>
+      </div>
+    </div>
+
+    <div class="source reveal" id="s2">
+      <div class="source-top">
+        <div>
+          <span class="source-num">2</span><span class="source-title">On-Page SEO & Content Strategy for US B2B Audience</span>
+          <div class="source-meta">Digital Marketing Specialist · NetCom Learning</div>
+        </div>
+        <div class="source-dates">May 2022 – Mar 2023</div>
+      </div>
+      <p class="source-desc">Built and executed a targeted on-page SEO and blog strategy for a US-facing ed-tech audience, alongside social campaigns across LinkedIn and Facebook.</p>
+      <div class="metrics">
+        <span class="metric-chip">+210% organic sessions</span>
+        <span class="metric-chip">30+ keywords in Top 10</span>
+        <span class="metric-chip">3x social engagement</span>
+      </div>
+    </div>
+
+    <div class="source reveal" id="s3">
+      <div class="source-top">
+        <div>
+          <span class="source-num">3</span><span class="source-title">Off-Page Strategy & Team Leadership</span>
+          <div class="source-meta">Sr. Digital Marketing Executive · MobileCoderz Technologies</div>
+        </div>
+        <div class="source-dates">Apr 2021 – May 2022</div>
+      </div>
+      <p class="source-desc">Led a 4-member SEO team on a link-building and off-page strategy, while shipping SEO-focused landing pages built with design and dev teams.</p>
+      <div class="metrics">
+        <span class="metric-chip">DA 22 → 38 in 8 months</span>
+        <span class="metric-chip">+250% organic growth</span>
+        <span class="metric-chip">+40% form fill rate</span>
+      </div>
+    </div>
+
+    <div class="source reveal" id="s4">
+      <div class="source-top">
+        <div>
+          <span class="source-num">4</span><span class="source-title">Technical SEO Foundations</span>
+          <div class="source-meta">Nethues Technologies & Sparx IT Solutions</div>
+        </div>
+        <div class="source-dates">2020 – 2023</div>
+      </div>
+      <p class="source-desc">Early-career roles built the technical backbone this specialty rests on: crawlability audits, competitor gap analysis, and keyword-driven content pillars.</p>
+      <div class="metrics">
+        <span class="metric-chip">20+ keywords to Top 10</span>
+        <span class="metric-chip">+35% CTR</span>
+        <span class="metric-chip">+120% organic traffic</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="built" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">Reference [4]</div>
+      <div class="section-title">Projects I've Built</div>
+      <div class="section-sub">Beyond strategy — tools built to make the work faster and more reliable.</div>
+    </div>
+    <div class="tool-grid">
+      <div class="tool-card reveal">
+        <div class="tool-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 15 8l6 1-4.5 4.4L17.5 20 12 17l-5.5 3 1-6.6L3 9l6-1z"/></svg>
+        </div>
+        <h3>AI-Powered SEO/AEO Analyzer</h3>
+        <p>A standalone audit tool built on the Anthropic API with live web search — designed to run reusable, structured SEO and AI-visibility audits for client work.</p>
+        <div class="tool-stack">Anthropic API · Web Search · HTML/JS</div>
+      </div>
+      <div class="tool-card reveal">
+        <div class="tool-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v6H4zM4 14h7v6H4zM14 14h6v6h-6z"/></svg>
+        </div>
+        <h3>Content Automation Pipeline</h3>
+        <p>An n8n workflow that connects research, drafting, and publishing — from topic research through to WordPress, with Notion, Slack, and Gmail tied in for review and handoff.</p>
+        <div class="tool-stack">n8n · Perplexity · GPT-4o mini · WordPress</div>
+      </div>
+      <div class="tool-card reveal">
+        <div class="tool-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10M4 17l2 3h12l2-3M4 17h16"/></svg>
+        </div>
+        <h3>Reddit MCP Server</h3>
+        <p>A Node.js MCP server with a parallel Express HTTP bridge, built to expose Reddit data to GPT Actions — hands-on work at the intersection of marketing and dev tooling.</p>
+        <div class="tool-stack">Node.js · MCP · Express · GPT Actions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">Structured Data</div>
+      <div class="section-title">Skills, Marked Up</div>
+      <div class="section-sub">Same schema principles I implement for clients — applied here.</div>
+    </div>
+    <div class="schema-block reveal">
+<span class="c">&lt;script type="application/ld+json"&gt;</span><br>
+{<br>
+&nbsp;&nbsp;<span class="k">"@type"</span>: <span class="s">"Person"</span>,<br>
+&nbsp;&nbsp;<span class="k">"name"</span>: <span class="s">"Abhi Pal"</span>,<br>
+&nbsp;&nbsp;<span class="k">"jobTitle"</span>: <span class="s">"AI-Driven SEO & Digital Growth Strategist"</span>,<br>
+&nbsp;&nbsp;<span class="k">"knowsAbout"</span>: [<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"AEO / GEO (AI Search Optimization)"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"Technical SEO & Site Audits"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"Schema & Structured Data"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"E-E-A-T & Author Authority"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"Content Strategy & AI Citation Tracking"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"GA4, Google Search Console, SEMrush, Ahrefs"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"Workflow Automation (n8n)"</span><br>
+&nbsp;&nbsp;],<br>
+&nbsp;&nbsp;<span class="k">"yearsOfExperience"</span>: <span class="s">"6+"</span><br>
+}<br>
+<span class="c">&lt;/script&gt;</span>
+    </div>
+  </div>
+</section>
+
+<section id="log" style="background:var(--card);border-top:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">Index Log</div>
+      <div class="section-title">Experience Timeline</div>
+    </div>
+    <div class="log">
+      <div class="log-item reveal">
+        <div class="log-date">AUG 2023 — PRESENT</div>
+        <div class="log-role">Senior Digital Marketing Executive</div>
+        <div class="log-co">Quokka Labs · Noida (Hybrid)</div>
+      </div>
+      <div class="log-item reveal">
+        <div class="log-date">APR 2023 — AUG 2023</div>
+        <div class="log-role">Digital Marketing Analyst</div>
+        <div class="log-co">Nethues Technologies Pvt. Ltd. · Rohini, Delhi</div>
+      </div>
+      <div class="log-item reveal">
+        <div class="log-date">MAY 2022 — MAR 2023</div>
+        <div class="log-role">Digital Marketing Specialist</div>
+        <div class="log-co">NetCom Learning · Noida (Remote)</div>
+      </div>
+      <div class="log-item reveal">
+        <div class="log-date">APR 2021 — MAY 2022</div>
+        <div class="log-role">Sr. Digital Marketing Executive</div>
+        <div class="log-co">MobileCoderz Technologies · Noida (Hybrid)</div>
+      </div>
+      <div class="log-item reveal">
+        <div class="log-date">FEB 2020 — APR 2021</div>
+        <div class="log-role">Digital Marketing Executive</div>
+        <div class="log-co">Sparx IT Solutions Pvt. Ltd. · Noida (Remote)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2 class="slab">Let's talk SEO & AI search.</h2>
+    <p>Open to organic marketing, SEO, and AEO/GEO strategy roles.</p>
+    <a class="cta-btn" href="mailto:Abhinavpal02@gmail.com">
+      Get in touch
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <div class="footer-links">
+      <a href="mailto:Abhinavpal02@gmail.com">Email</a>·
+      <a href="tel:+919650115654">Phone</a>·
+      <a href="http://linkedin.com/in/abhipal-digitalmarketer" target="_blank" rel="noopener">LinkedIn</a>·
+      <span>New Delhi, India</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Typewriter effect for search query
+  const query = "who's a good seo strategist for a saas platform";
+  const el = document.getElementById('typed-query');
+  let i = 0;
+  function type(){
+    if(i <= query.length){
+      el.textContent = query.slice(0, i);
+      i++;
+      setTimeout(type, 32);
+    }
+  }
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    el.textContent = query;
+  } else {
+    type();
+  }
+
+  // Jump + flash highlight for citations
+  function jump(id){
+    const target = document.getElementById(id);
+    if(!target) return;
+    target.scrollIntoView({behavior:'smooth', block:'center'});
+    target.classList.add('flash');
+    setTimeout(()=>target.classList.remove('flash'), 1600);
+  }
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
